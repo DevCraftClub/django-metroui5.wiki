@@ -1,0 +1,1 @@
+[English documentation](https://github.com/DevCraftClub/django-metroui5/wiki) | [Документация на русском](https://readme.devcraft.club)
