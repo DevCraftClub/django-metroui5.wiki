@@ -195,7 +195,7 @@ Visit http://127.0.0.1:8000/ and check if MetroUI5 is working correctly.
 
 ## Next Steps
 
-- [Quick Start Tutorial](Quick-Start-Tutorial) - Get started with your first MetroUI5 components
+- [Quick Start Tutorial](Quick-Start-(Englisch)) - Get started with your first MetroUI5 components
 - [Template Tags Reference](Template-Tags-Reference) - Learn about available template tags
 - [Components Guide](Components-Guide) - Explore MetroUI components
 
